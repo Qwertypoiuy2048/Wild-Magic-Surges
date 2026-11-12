@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Wild-Magic-Surges")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+959291e5b3543a89291bb1bc98f1527ec8ede523")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b111dbf87a50f33d04c1ec68c8982d66529621cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Wild-Magic-Surges")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Wild-Magic-Surges")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
